@@ -1,0 +1,11 @@
+Act as a Technical Lead, I would like to create Employee crud application
+
+Please find the skills below:
+
+Java 21
+Spring boot
+H2 database (Employee: id, name, email, createdAt, updatedAt, Address: id, city, country)
+Swagger
+Pom with Dependency
+
+add Junit and Mockito test cases
